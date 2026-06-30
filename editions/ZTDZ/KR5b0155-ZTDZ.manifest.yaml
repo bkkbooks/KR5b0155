@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0155/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5b0155/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 洪恩靈濟真君集福午朝儀
+  date: '2015-08-29 00:12:03.864042'
+  source:
+    repository: kanripo
+    path: KR5b0155
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0155_000-ZTDZ.yaml, hash: 'sha256:f52b20835055172f37167239ec5a72e3b96ccb6a41df4a419fc39bd1749ff068'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0155_000-ZTDZ.markers.yaml, hash: 'sha256:7c715b10e23f8e11df03631c21efb0df6f0ac5f725929a687aa316bad02ff6a0'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0155_SJB_000-090015b
+    span:
+    - body
+    - 0
+    - 2118
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:97d4df96a6fbfd6991a319d354134ead3cc3a159ea9f789660566f6cbb6421a1
